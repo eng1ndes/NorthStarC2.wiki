@@ -1,6 +1,6 @@
 NorthStar Stager is a .NET application that connects to the NorthStar C2 server through HTTP / HTTPS requests.
 <br>
-It receives commands from the server through XOR encrypted connection and sends the output of the commands to the server via HTTP POST request. See [list of commands](https://github.com/EnginDemirbilek/NorthStarC2/wiki/_new#available-commands).
+It receives commands from the server through XOR encrypted connection and sends the output of the commands to the server via HTTP POST request. See [list of commands](https://github.com/EnginDemirbilek/NorthStarC2/wiki/NorthStar-Stager-%7C-Commands#available-commands).
 <br>
 <br>
 To get started, simply edit the "mainuri" variable from the source code to your NorthStar C2 server so the stager initiates the connection once executed.
