@@ -16,7 +16,7 @@ Second phase:
 1. NorthStar Stager sends a HTTP POST request to /update.php. This request contains information about the victim machine including hostname, username, user privileges and working directory.The data sent is encrypted with the XOR key taken in the previous phase and is in base64 format.
 2. NorthStar C2 server decrypts the incoming data, checks the id value and saves the information on the database and returns "HTTP 200 OK" response to the NorthStar Stager.
 3. NorthStar Stager receives the response and registration is complete.
-<img src="https://github.com/hekindmn/test/blob/master/2/stager_workflow.png">
+<img src="https://github.com/EnginDemirbilek/NorthStarC2/blob/master/wwiki/Server-Side-Registration-Workflow.png">
 <br>
 
 
@@ -28,6 +28,6 @@ Second phase:
 5. Command output can be seen in interact.php
 6. In each new command, the output of the old command is deleted from the database.
 <br>
-<img src="https://github.com/hekindmn/test/blob/master/2/command-workflow.png">
+<img src="https://github.com/EnginDemirbilek/NorthStarC2/blob/master/wwiki/CommandControl-Full-Workflow.png">
 <br>
 <br>
