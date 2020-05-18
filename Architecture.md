@@ -26,7 +26,7 @@ Second phase:
 3. Stager sends the output of the command to /smanage.php
 4. The command output is inserted into the database on the server side
 5. Command output can be seen in interact.php
-6. In each new command, the output of the old command is deleted from the database
+6. In each new command, the output of the old command is deleted from the database.
 <br>
 <img src="https://github.com/hekindmn/test/blob/master/2/command-workflow.png">
 <br>
