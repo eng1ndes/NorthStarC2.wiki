@@ -93,4 +93,52 @@ We have tested and confirmed that NorthStar C2 server is operating as expected o
 5. Windows 8
 
 
-All you need is to have an [XAMP](https://www.apachefriends.org/index.html) up and running and refer to manual installation steps for database queries.
+Download & install : [XAMP](https://www.apachefriends.org/index.html)
+<br>
+After the installation, start **Apache** and **MySQL**
+<img src="https://github.com/EnginDemirbilek/NorthStarC2/blob/master/wwiki/xamp1.PNG">
+<br>
+<br>
+Once they start up, download zip file from here and extract it under
+<br>
+**C:\XAMPP\htdocs**
+<br>
+<br>
+<img src="https://github.com/EnginDemirbilek/NorthStarC2/blob/master/wwiki/xamp2.PNG">
+<br>
+<br>
+After the extraction, go back to XAMPP Control Panel and click **Shell**
+<img src="https://github.com/EnginDemirbilek/NorthStarC2/blob/master/wwiki/xamp3.PNG">
+<br>
+<br>
+Log into mysql service
+<br>
+`mysql -h localhost -u root -p`
+<br>
+MariaDB does not have a default root password so we have to assign one:
+<br>
+`ALTER USER 'root'@'localhost' IDENTIFIED BY 'password';`
+<br>
+<br>
+After that, we need to create a database and import **northstar.sql** into it
+<br>
+`CREATE DATABASE northstar;`
+<br>
+`USE northstar;`
+<br>
+`SOURCE C:\xampp\htdocs\northstar.sql`
+<br>
+<img src="https://github.com/EnginDemirbilek/NorthStarC2/blob/master/wwiki/xamp4.PNG">
+<br>
+<br>
+Insert the **northstar.sql** into the newly created database
+<br>
+`INSERT INTO users(username,password) values('usernamehere',MD5('NorthyBoiPASSWORDHERENorthyBoi'));`
+<br>
+<br>
+Edit the C:\xampp\conn.php 
+<br>
+<img src="https://github.com/EnginDemirbilek/NorthStarC2/blob/master/wwiki/xamp5.PNG">
+<br>
+<br>
+Thats it! If you've done everything right, you should be able to navigate to http://127.0.0.1/getin.php and login with the credentials you specified during the install
