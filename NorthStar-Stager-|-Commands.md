@@ -3,10 +3,13 @@ NorthStar Stager is a .NET application that connects to the NorthStar C2 server 
 It receives commands from the server through XOR encrypted connection and sends the output of the commands to the server via HTTP POST request. See [list of commands](https://github.com/EnginDemirbilek/NorthStarC2/wiki/NorthStar-Stager-%7C-Commands#available-commands).
 <br>
 <br>
-To get started, simply edit the "mainuri" variable from the Program.cs main function to your NorthStar C2 server so the stager initiates the connection once executed.
+To get started, simply edit the "mainuri" variable from the **Program.cs** main function to your NorthStar C2 server so the stager initiates the connection once executed.
 <br>
 <br>
 <img src="https://github.com/EnginDemirbilek/NorthStarC2/blob/master/wwiki/programcs.PNG">
+<br>
+<br>
+Please make sure to specify full path, like **http://192.168.0.10/**. Dont forget to add "/" at the end of the uri!
 <br>
 <br>
 Compile the code with MSBuild.exe, which can be found in C:\Windows\Microsoft.NET\Framework64\v4.0.30319>MSBuild.exe
