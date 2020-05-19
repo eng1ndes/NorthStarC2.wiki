@@ -29,11 +29,24 @@ Create a database and import northstar.sql
 <br>
 ` sudo mysql -h localhost -u root -p `
 <br>
+<br>
+If you're using MariaDB, you need to execute the following query:
+<br>
+`ALTER USER 'root'@'localhost' IDENTIFIED BY 'password';`
+<br>
+<br>
+If you're using MySQL, you need to execute the following query:
+<br>
+`ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password';`
+<br>
+<br>
+After that, just go ahead as instructed below:
+<br>
 ` CREATE DATABASE databasename; `
 <br>
 ` USE databasename; `
 <br>
-` SOURCE northstar.sql `
+` SOURCE northstar.sql ` (Specify full path!)
 <br>
 `INSERT INTO users(username,password) values('usernamehere',MD5('NorthyBoiPASSWORDHERENorthyBoi'));`
 <br>
@@ -59,13 +72,22 @@ Change owner of the web server directory
 ` chown -R www-data:www-data /var/www/html `
 <br>
 <br>
-For security reasons, you can edit the /etc/mysql/my.cnf file accordingly:
+For security reasons, you should edit the /etc/mysql/my.cnf file accordingly:
 <br>
 Under the [mysql] line
 <br>
 bind-address = 127.0.0.1
 <br>
 skip-networking
+<br>
+<br>
+For security reasons, you should edit the /etc/apache2/apache2.conf file accordingly:
+<br>
+<Directory /var/www/>
+        Options -Indexes
+        AllowOverride None
+        Require all granted
+</Directory>
 <br>
 <br>
 Start the services
