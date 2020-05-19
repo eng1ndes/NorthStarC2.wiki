@@ -7,7 +7,7 @@ Installing NorthStar C2 Web GUI is fairly easy.All you need is a web server capa
 5. Kali Linux 2020.2
 6. Parrot OS Security 4.9.1
 
-If you'd like to install NorthStar C2 on Microsoft Windows, please see [Windows Installation](https://github.com/hekindmn/test/wiki/Installation#windows-installation)
+If you'd like to install NorthStar C2 on Microsoft Windows, please see [Windows Installation](https://github.com/EnginDemirbilek/NorthStarC2/wiki/Installation#windows-installation)
 
 # Manual Installation
 Should you encounter any problems during auto installation or your UNIX operating system is not currently supported for auto installation, manual installation is just like installing any other web application with a database.
