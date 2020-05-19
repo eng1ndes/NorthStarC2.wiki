@@ -90,6 +90,9 @@ For security reasons, you should edit the /etc/apache2/apache2.conf file accordi
 </Directory>
 <br>
 <br>
+For security reasons, in case directory listing remains enabled, Do not delete index.html files under /files/ and /sfiles/!
+<br>
+<br>
 Start the services
 <br>
 `systemctl start mysql `
