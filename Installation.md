@@ -54,7 +54,7 @@ After that, just go ahead as instructed below:
 Edit the **conn.php** file
 ``` 
 username = "root"
-password = "passwordoftherootuser"
+password = "password"
 dbname = "databasename"
 ``` 
 Copy the php files into the web server directory.
