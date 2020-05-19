@@ -154,7 +154,7 @@ After that, we need to create a database and import **northstar.sql** into it
 <img src="https://github.com/EnginDemirbilek/NorthStarC2/blob/master/wwiki/xamp4.PNG">
 <br>
 <br>
-Insert the **northstar.sql** into the newly created database
+Execute the following query to create a user for web GUI : 
 <br>
 `INSERT INTO users(username,password) values('usernamehere',MD5('NorthyBoiPASSWORDHERENorthyBoi'));`
 <br>
