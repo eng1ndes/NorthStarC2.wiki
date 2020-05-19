@@ -96,18 +96,18 @@ In case directory listing remains enabled, Do not delete index.html files under 
 <br>
 Start the services
 <br>
-`systemctl start mysql`
+**systemctl start mysql**
 <br>
 <br>
-`systemctl start apache2 `
+**systemctl start apache2**
 <br>
 <br>
 <br>
 You can also enable them if you want NorthStar C2 to start on boot
 <br>
-` systemctl enable mysql `
+systemctl enable mysql
 <br>
-` systemctl enable apache2 `
+systemctl enable apache2
 <br>
 <br>
 If you've done everything right, you should be able to navigate to http://127.0.0.1/getin.php and login with the credentials you specified during the install 
