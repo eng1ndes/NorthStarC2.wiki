@@ -72,7 +72,7 @@ Change owner of the web server directory
 ` chown -R www-data:www-data /var/www/html `
 <br>
 <br>
-For security reasons, you should edit the /etc/mysql/my.cnf file accordingly:
+**For security reasons**, you should edit the /etc/mysql/my.cnf file accordingly:
 <br>
 Under the [mysql] line
 <br>
@@ -81,23 +81,26 @@ bind-address = 127.0.0.1
 skip-networking
 <br>
 <br>
-For security reasons, you should edit the /etc/apache2/apache2.conf file accordingly:
+**For security reasons**, you should edit the /etc/apache2/apache2.conf file accordingly:
 <br>
+```
 <Directory /var/www/>
         Options -Indexes
         AllowOverride None
         Require all granted
 </Directory>
+```
 <br>
-<br>
-For security reasons, in case directory listing remains enabled, Do not delete index.html files under /files/ and /sfiles/!
+In case directory listing remains enabled, Do not delete index.html files under /files/ and /sfiles/!
 <br>
 <br>
 Start the services
 <br>
-`systemctl start mysql `
+`systemctl start mysql`
+<br>
 <br>
 `systemctl start apache2 `
+<br>
 <br>
 <br>
 You can also enable them if you want NorthStar C2 to start on boot
