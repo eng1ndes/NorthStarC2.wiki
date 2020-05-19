@@ -52,14 +52,11 @@ After that, just go ahead as instructed below:
 <br>
 <br>
 Edit the **conn.php** file
-<br>
+``` 
 username = "root"
-<br>
 password = "passwordoftherootuser"
-<br>
 dbname = "databasename"
-<br>
-<br>
+``` 
 Copy the php files into the web server directory.
 <br>
 If you have any other web application running, please remove them from /var/www/html/ dir.
@@ -90,25 +87,23 @@ skip-networking
         Require all granted
 </Directory>
 ```
-<br>
-In case directory listing remains enabled, Do not delete index.html files under /files/ and /sfiles/!
-<br>
-<br>
+
+**In case directory listing remains enabled, Do not delete index.html files under /files/ and /sfiles/!**
+
+
 Start the services
-<br>
-**systemctl start mysql**
-<br>
-<br>
-**systemctl start apache2**
-<br>
-<br>
-<br>
+
+``` 
+systemctl start mysql 
+systemctl start apache2
+```
+
 You can also enable them if you want NorthStar C2 to start on boot
-<br>
+
+``` 
 systemctl enable mysql
-<br>
 systemctl enable apache2
-<br>
+``` 
 <br>
 If you've done everything right, you should be able to navigate to http://127.0.0.1/getin.php and login with the credentials you specified during the install 
 
