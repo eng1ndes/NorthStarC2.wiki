@@ -45,4 +45,7 @@ After being executed,the stager will have a process name of **System Health Chec
 | sam | Tries to dump SAM via reg save command|    n/a |
 | wait | Sets a wait time before executing commands (seconds) |  1 - 5 |
 | screenshot | Takes a screenshot | n/a |
+| pers - persistence | Persistence via start-up folder | n/a |
 | die | Terminates the process and deletes the stager .exe| n/a |
+
+
