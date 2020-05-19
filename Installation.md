@@ -93,4 +93,4 @@ We have tested and confirmed that NorthStar C2 server is operating as expected o
 5. Windows 8
 
 
-All you need is to have an [XAMP](https://www.apachefriends.org/tr/download) up and running and refer to manual installation steps for database queries.
+All you need is to have an [XAMP](https://www.apachefriends.org/index.html) up and running and refer to manual installation steps for database queries.
