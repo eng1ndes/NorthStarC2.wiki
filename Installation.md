@@ -63,7 +63,7 @@ For security reasons, you can edit the /etc/mysql/my.cnf file accordingly:
 <br>
 Under the [mysql] line
 <br>
-bind-address = 127.0.01
+bind-address = 127.0.0.1
 <br>
 skip-networking
 <br>
